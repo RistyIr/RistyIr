@@ -1,16 +1,20 @@
-## Hi there 👋
+# 👋 Bienvenue sur mon profil GitHub
 
-<!--
-**RistyIr/RistyIr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 👨‍💻 Développeur Web  
+Je suis **développeur web fullstack**, passionné par la création d’applications/sites web modernes et performantes.  
 
-Here are some ideas to get you started:
+**Technologies principales :**  
+- Laravel | PHP | JavaScript  
+- CSS | TailwindCSS | Bootstrap  
+- Livewire  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🖥️ Technicien Informatique  
+Expérience dans le support et la gestion des environnements informatiques.  
+
+- Assistance et support utilisateur  
+- Maîtrise du système Windows  
+- Installation, configuration et optimisation  
+- Déploiement et maintenance de solutions logicielles  
+
